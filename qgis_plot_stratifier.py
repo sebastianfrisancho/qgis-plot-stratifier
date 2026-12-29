@@ -38,6 +38,7 @@ from qgis.core import (
     QgsGeometry,
     QgsPointXY,
     QgsProject,
+    QgsRasterLayer,
     QgsSpatialIndex,
     QgsVectorLayer,
     QgsMessageLog,
